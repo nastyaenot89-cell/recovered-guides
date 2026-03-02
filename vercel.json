@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/marathon/(.*)", "destination": "/marathon/index.html" },
+    { "source": "/heat/(.*)", "destination": "/heat/index.html" },
+    { "source": "/sick/(.*)", "destination": "/sick/index.html" },
+    { "source": "/taper/(.*)", "destination": "/taper/index.html" }
+  ]
+}

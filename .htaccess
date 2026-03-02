@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Serve existing files and directories directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# SPA fallbacks for subfolders
+RewriteRule ^marathon/(.*)$ /marathon/index.html [L]
+RewriteRule ^heat/(.*)$ /heat/index.html [L]
+RewriteRule ^sick/(.*)$ /sick/index.html [L]
+RewriteRule ^taper/(.*)$ /taper/index.html [L]

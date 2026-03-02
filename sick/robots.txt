@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+Disallow: /api/*
+Sitemap: https://sickguide-iyaokwaa.manus.space/sitemap.xml
