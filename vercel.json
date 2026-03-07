@@ -3,6 +3,7 @@
     { "source": "/marathon/(.*)", "destination": "/marathon/index.html" },
     { "source": "/heat/(.*)", "destination": "/heat/index.html" },
     { "source": "/sick/(.*)", "destination": "/sick/index.html" },
-    { "source": "/taper/(.*)", "destination": "/taper/index.html" }
+    { "source": "/taper/(.*)", "destination": "/taper/index.html" },
+    { "source": "/recovery-after-40/(.*)", "destination": "/recovery-after-40/index.html" }
   ]
 }
